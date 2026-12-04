@@ -1,0 +1,8 @@
+{% extends "blogs/base.html" %}
+{% block page_header %}
+    <h1 class="h2">Выход выполнен</h1>
+{% endblock page_header %}
+{% block content %}
+    <p>Вы завершили сеанс работы с блогом.</p>
+    <a class="btn btn-primary" href="{% url 'users:login' %}">Войти снова</a>
+{% endblock content %}

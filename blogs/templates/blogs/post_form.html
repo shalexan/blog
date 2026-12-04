@@ -1,0 +1,17 @@
+{% extends "blogs/base.html" %}
+{% load bootstrap4 %}
+{% block page_header %}
+    <h1 class="h2">{{ title }}</h1>
+{% endblock page_header %}
+{% block content %}
+    <div class="row">
+        <div class="col-lg-8">
+            <form method="post" novalidate>
+                {% csrf_token %}
+                {% bootstrap_form form %}
+                <button type="submit" class="btn btn-primary">Сохранить</button>
+                <a class="btn btn-outline-secondary" href="{% url 'blogs:index' %}">Отмена</a>
+            </form>
+        </div>
+    </div>
+{% endblock content %}
